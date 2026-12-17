@@ -24,8 +24,6 @@ const CONFIG = {
 
     `Previously, I was a research intern at <a href="https://www.qualcomm.com/research/artificial-intelligence">Qualcomm AI Research</a>, supervised by <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=1U3vbI0AAAAJ">Dr. Xiaopeng Zhang</a>, where I worked on efficient and personalized on-device speech recognition. I also worked on continual learning with <a href="https://isabeaups.github.io/">Prof. Isabeau Prémont-Schwarz</a> at McGill.`,
 
-    `<b style="color: var(--accent, #c62828)">I am currently applying for PhD programs starting in Fall 2027!</b>`,
-
     `Outside of research, I enjoy 🏸, 𓌉◯𓇋, and fingerstyle guitar!`
   ],
 
